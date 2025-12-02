@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+client/node_modules/
+
+# Environment variables
+.env
+
+# Build files
+dist/
+build/
